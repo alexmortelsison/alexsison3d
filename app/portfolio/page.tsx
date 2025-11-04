@@ -9,6 +9,7 @@ export default function PortfolioPage() {
           <div>
             <video src={"bg.mp4"} height={400} width={400} />
             <p className="font-overcamebold">Apesnobiety</p>
+            <p className="font-overcamebold text-sm">New York Times Square</p>
           </div>
           <div>
             <Image
@@ -118,7 +119,7 @@ export default function PortfolioPage() {
               width={400}
               className="h-42 w-300 object-cover hover:scale-200 duration-200"
             />
-            <p className="font-overcamebold">Exhibit Booth</p>
+            <p className="font-overcamebold">Exhibit Booth and Kiosk</p>
           </div>
         </div>
       </div>
