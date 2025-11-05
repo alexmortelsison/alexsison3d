@@ -8,7 +8,7 @@ import { BiLeftArrow, BiRightArrow } from "react-icons/bi";
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen w-full">
+    <div className="min-h-screen w-full bg-linear-to-b from-black/90 to-black/90 text-white">
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col justify-center items-center text-center pt-64 font-mono text-4xl">
           <h1>alexismsison@gmail.com</h1>

@@ -3,7 +3,7 @@ import React from "react";
 
 export default function PortfolioPage() {
   return (
-    <div className="min-h-screen w-full">
+    <div className="min-h-screen w-full bg-linear-to-b from-black/90 to-black/90">
       <div className="max-w-7xl mx-auto px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 pt-48 space-x-4 space-y-8">
           <div>
@@ -119,7 +119,7 @@ export default function PortfolioPage() {
               width={400}
               className="h-42 w-300 object-cover hover:scale-200 duration-200"
             />
-            <p className="font-overcamebold">Exhibit Booth and Kiosk</p>
+            <p className="font-overcamebold">Exhibit Booth</p>
           </div>
         </div>
       </div>
